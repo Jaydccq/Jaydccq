@@ -2,13 +2,14 @@
 <div align="center">
 
   <!-- Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hongxi+Chen+%F0%9F%91%8B;Software+Engineer+%7C+ECE+Grad+Student+%40+Duke;Distributed+Systems+%7C+Databases+%7C+Mobile+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Hongxi+Chen+%F0%9F%91%8B;Software+Engineer+%7C+CS+Grad+Student+%40+Duke;AI+Research+Platforms+%7C+FinTech+%7C+Distributed+Systems;Full-Stack+%7C+Mobile+Apps+%7C+Backend+Infrastructure" alt="Typing SVG" />
 
   <!-- Short intro -->
   <p>
     🚀 Software engineering enthusiast with a strong mathematics background.<br/>
-    🎓 M.S. in Computer Engineering (Software Engineering track) @ Duke University.<br/>
-    🧠 I love building reliable systems, data-intensive backends, and mobile apps that feel smooth to use.
+    🎓 M.S. in Computer Science (Software Engineering track) @ Duke University.<br/>
+    🤖 I love building AI-driven platforms, reliable distributed systems, and data-intensive backends.<br/>
+    📱 From NestJS APIs and RAG pipelines to React frontends and Android apps — I enjoy the full stack.
   </p>
 
   <!-- Badges -->
@@ -26,7 +27,7 @@
 ## 🎓 Education
 
 - **Duke University, USA** (Aug 2024 – May 2026)  
-  M.S. in Computer Science – Software Engineering 
+  M.S. in Computer Science – Software Engineering Track
 
 - **University of Nottingham Ningbo China** (Sep 2020 – Jun 2024)  
   B.Sc. in Math – strong foundation in mathematics & AI
@@ -39,6 +40,7 @@
 
 **Languages**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
@@ -48,8 +50,10 @@
 
 **Frameworks & Libraries**
 
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 
@@ -66,6 +70,12 @@
 
 ## 💼 What I’m Interested In
 
+- 🤖 **AI-assisted platforms & RAG pipelines**  
+  Building LLM-powered research tools with retrieval-augmented generation, agent orchestration, and real-time data ingestion.
+
+- 📈 **FinTech & financial data systems**  
+  Integrating market data APIs, trading systems, and risk analytics into production-grade platforms.
+
 - 🏗 **Distributed systems & backend infrastructure**  
   Building services that are fault-tolerant, observable, and scalable.
 
@@ -80,6 +90,25 @@
 ## 🚀 Featured Projects
 
 > A few projects that reflect what I like to build:
+
+### 🔍 FinSentinel  
+**Repo:** [Jaydccq/FinSentinel](https://github.com/Jaydccq/FinSentinel)  
+An **AI-assisted investment research & risk platform** built as a TypeScript monorepo.  
+- NestJS API with LLM agent orchestration and a RAG (Retrieval-Augmented Generation) pipeline  
+- Next.js frontend with real-time market data and document analysis  
+- Integrates OpenRouter, Polygon.io, OKX, and OpenBB; full observability with Prometheus + Grafana  
+- Containerised with Docker Compose for both local dev and production-like deployments
+
+---
+
+### 🃏 poker_trainer  
+**Repo:** [Jaydccq/poker_trainer](https://github.com/Jaydccq/poker_trainer)  
+An interactive **poker training app** built with Next.js and TypeScript.  
+- Helps players study hand ranges, equity calculations, and decision-making  
+- Modern React UI with server-side rendering via Next.js App Router  
+- Built as a learning tool combining game theory and frontend engineering
+
+---
 
 ### 🛒 mini-amazon-ups  
 **Repo:** [Jaydccq/mini-amazon-ups](https://github.com/Jaydccq/mini-amazon-ups)  
@@ -142,6 +171,6 @@ A ride-sharing platform prototype built with **Django + JavaScript**.
 
 - 💬 Open an issue on any repo if you’d like to discuss the design or implementation.
 - ⭐ If you find something useful here, a star always makes my day.
-- 🚀 Always open to collaborations on distributed systems, backend infrastructure, or mobile apps.
+- 🚀 Always open to collaborations on AI platforms, FinTech systems, distributed systems, backend infrastructure, or mobile apps.
 
 
