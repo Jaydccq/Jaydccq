@@ -1,147 +1,255 @@
-<!-- Profile Header -->
-<div align="center">
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B1020,35:16213E,70:1A1A2E,100:0F3460&text=Hongxi%20Chen&fontColor=FFFFFF&fontSize=44&fontAlignY=38&desc=AI%20Systems%20%7C%20Agent%20Workflows%20%7C%20Backend%20Infrastructure&descAlignY=58&animation=fadeIn"
+    alt="header"
+    width="100%"
+  />
+</p>
 
-  <!-- Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hongxi+Chen+%F0%9F%91%8B;Software+Engineer+%7C+ECE+Grad+Student+%40+Duke;Distributed+Systems+%7C+Databases+%7C+Mobile+Apps" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=M.S.+in+Software+Engineering+at+Duke+University;Building+RAG+platforms%2C+agent+workflows%2C+and+production-minded+backends;Focused+on+evaluation+loops%2C+observability%2C+and+reliable+tool-integrated+systems" alt="Typing SVG" />
+</p>
 
-  <!-- Short intro -->
-  <p>
-    🚀 Software engineering enthusiast with a strong mathematics background.<br/>
-    🎓 M.S. in Computer Engineering (Software Engineering track) @ Duke University.<br/>
-    🧠 I love building reliable systems, data-intensive backends, and mobile apps that feel smooth to use.
-  </p>
+<p align="center">
+  <a href="https://github.com/Jaydccq?tab=followers">
+    <img src="https://img.shields.io/github/followers/Jaydccq?style=for-the-badge&logo=github&label=Followers&color=0F172A" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Jaydccq&style=for-the-badge&color=1F6FEB" />
+  <a href="https://www.linkedin.com/in/hongxi-chen-063721324/">
+    <img src="https://img.shields.io/badge/LinkedIn-Hongxi%20Chen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-  <!-- Badges -->
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Jaydccq&style=flat-square&color=blueviolet" alt="Profile views" />
-    <a href="https://github.com/Jaydccq?tab=followers">
-      <img src="https://img.shields.io/github/followers/Jaydccq?label=Followers&style=flat-square" alt="GitHub followers" />
-    </a>
-  </p>
-
-</div>
-
----
-
-## 🎓 Education
-
-- **Duke University, USA** (Aug 2024 – May 2026)  
-  M.S. in Computer Science – Software Engineering 
-
-- **University of Nottingham Ningbo China** (Sep 2020 – Jun 2024)  
-  B.Sc. in Math – strong foundation in mathematics & AI
-
----
-
-## 🧰 Tech Stack
-
-> Tools & languages I enjoy using in real projects:
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-
-**Systems & Databases**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+<p align="center">
+  <a href="https://github.com/Jaydccq/FinSentinel">
+    <img src="https://img.shields.io/badge/Featured-FinSentinel-111827?style=flat-square" />
+  </a>
+  <a href="https://github.com/Jaydccq/career-ops">
+    <img src="https://img.shields.io/badge/Featured-career--ops-111827?style=flat-square" />
+  </a>
+  <a href="https://github.com/Jaydccq/mini-amazon-ups">
+    <img src="https://img.shields.io/badge/Featured-mini--amazon--ups-111827?style=flat-square" />
+  </a>
+  <a href="https://github.com/Jaydccq/mini-ups">
+    <img src="https://img.shields.io/badge/Featured-mini--ups-111827?style=flat-square" />
+  </a>
+  <a href="https://github.com/Jaydccq/amazon-database">
+    <img src="https://img.shields.io/badge/Featured-amazon--database-111827?style=flat-square" />
+  </a>
+</p>
 
 ---
 
-## 💼 What I’m Interested In
+## About Me
 
-- 🏗 **Distributed systems & backend infrastructure**  
-  Building services that are fault-tolerant, observable, and scalable.
+I am a software engineer focused on AI systems, agent workflows, and backend infrastructure.
 
-- 🗄 **Databases & data-intensive applications**  
-  Query optimization, indexing, consistency models, and system design.
+My recent work centers on:
+- building RAG and document-processing pipelines
+- designing tool-integrated agent systems
+- creating evaluation loops and workflow automation
+- shipping multi-service applications with strong engineering guardrails
+- combining backend reliability with product-minded delivery
 
-- 📱 **Mobile & full-stack development**  
-  From RESTful APIs and database layers to interactive frontends and mobile apps.
-
----
-
-## 🚀 Featured Projects
-
-> A few projects that reflect what I like to build:
-
-### 🛒 mini-amazon-ups  
-**Repo:** [Jaydccq/mini-amazon-ups](https://github.com/Jaydccq/mini-amazon-ups)  
-A miniature **e-commerce + logistics** system built in Python.  
-- Handles order lifecycle: placing orders, packing, shipping, and delivery tracking  
-- Integrates with a simulated world and logistics service (UPS-style)  
-- Demonstrates network communication, protocol design, and robust server software
+I care about systems that are not only intelligent, but also observable, testable, and production-ready.
 
 ---
 
-### 🗃 amazon-database  
-**Repo:** [Jaydccq/amazon-database](https://github.com/Jaydccq/amazon-database)  
-An experimental **database interface** inspired by Amazon-style product catalogs.  
-- Web UI with HTML + SQL backend  
-- Supports product search, filtering, and management  
-- Focus on schema design and query logic
+## Current Focus
+
+```text
+AI Systems
+├─ RAG pipelines
+├─ tool orchestration
+├─ agent workflows
+└─ evaluation and feedback loops
+
+Backend Engineering
+├─ distributed services
+├─ API and service boundaries
+├─ queue and event driven workflows
+└─ observability and operational reliability
+
+Engineering Style
+├─ repository-first specs
+├─ explicit workflow contracts
+├─ deterministic guardrails
+└─ human-controlled critical logic
+```
 
 ---
 
-### 📦 mini-ups  
-**Repo:** [Jaydccq/mini-ups](https://github.com/Jaydccq/mini-ups)  
-A **Java-based parcel delivery simulator**.  
-- Emphasizes socket programming and network protocol handling  
-- Uses multi-threading to process concurrent orders  
-- Implements basic routing and status updates for packages
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,go,react,nextjs,nodejs,nestjs,spring,postgres,redis,docker,linux,git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG-Pipelines-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agents-Tool%20Orchestration-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Infra-Backend%20Systems-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Observability-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Evaluation%20Loops-0F172A?style=for-the-badge" />
+</p>
 
 ---
 
-### 🌐 http-cache-proxy  
-**Repo:** [Jaydccq/-http-cache-proxy](https://github.com/Jaydccq/-http-cache-proxy)  
-An **HTTP caching proxy** written in C++.  
-- Forwards client requests and caches responses to reduce latency  
-- Implements cache replacement strategies and logging  
-- Good example of low-level systems programming + networking
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FinSentinel</h3>
+      <p>
+        AI-assisted investment research and risk platform built as a TypeScript monorepo.
+        Includes a NestJS API, Next.js frontend, agent orchestration, trading integrations,
+        document ingestion, and RAG workflows.
+      </p>
+      <p>
+        <strong>Highlights:</strong> multi-service architecture, RAG pipeline, shared packages,
+        PostgreSQL, Redis, observability, production-oriented backend design.
+      </p>
+      <p>
+        <a href="https://github.com/Jaydccq/FinSentinel">Repository</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BattleShip AI</h3>
+      <p>
+        Research-heavy Battleship project spanning game logic, web gameplay, and learning-based
+        decision systems. Combines Java and web services with reinforcement learning based action selection.
+      </p>
+      <p>
+        <strong>Highlights:</strong> PPO-based opponent service, Java to Python bridge, Spring backend,
+        web integration, model serving, game AI under partial observability.
+      </p>
+      <p>
+        <strong>Status:</strong> private research project
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>mini-amazon-ups / mini-ups</h3>
+      <p>
+        Distributed e-commerce and logistics simulation projects focused on order lifecycle,
+        delivery coordination, protocol handling, and robust backend interaction.
+      </p>
+      <p>
+        <strong>Highlights:</strong> network communication, backend workflow design, simulated logistics,
+        concurrent processing, systems-oriented engineering.
+      </p>
+      <p>
+        <a href="https://github.com/Jaydccq/mini-amazon-ups">mini-amazon-ups</a><br/>
+        <a href="https://github.com/Jaydccq/mini-ups">mini-ups</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>amazon-database</h3>
+      <p>
+        Experimental database-oriented project inspired by Amazon-style catalog workflows,
+        focused on schema design, query logic, and product data handling.
+      </p>
+      <p>
+        <strong>Highlights:</strong> SQL thinking, data modeling, backend data flow, product catalog management.
+      </p>
+      <p>
+        <a href="https://github.com/Jaydccq/amazon-database">Repository</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>What these projects show</h3>
+      <p>
+        Together, these projects show a profile centered on applied AI systems,
+        backend depth, workflow automation, and production-minded engineering.
+      </p>
+      <p>
+        The goal is not just to build demos, but to ship systems with clear boundaries,
+        measurable behavior, and practical value.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🚕 django-uber  
-**Repo:** [Jaydccq/django-uber](https://github.com/Jaydccq/django-uber)  
-A ride-sharing platform prototype built with **Django + JavaScript**.  
-- User registration and authentication  
-- Creating ride requests & simple matching logic  
-- Real-time map display and trip status updates
+## Featured Repository Order
+
+```text
+1. FinSentinel
+2. career-ops
+3. mini-amazon-ups
+4. mini-ups
+5. amazon-database
+```
 
 ---
 
-## 📊 GitHub Stats
+## What I Like Building
 
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=Jaydccq&show_icons=true&theme=radical" alt="Hongxi's GitHub stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaydccq&layout=compact&theme=radical" alt="Top Langs" />
-
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>AI Applications</h3>
+      <p>
+        I like building systems where LLMs are part of a larger product architecture instead of a standalone demo.
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Reliable Workflows</h3>
+      <p>
+        I care about validation layers, explicit contracts, instrumentation, and feedback loops that make AI systems safer to operate.
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Backend Depth</h3>
+      <p>
+        I enjoy the engineering side of services, APIs, databases, queuing, deployment, and the discipline required to keep systems maintainable.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🤝 Let’s Connect
+## Engineering Principles
 
-- 💬 Open an issue on any repo if you’d like to discuss the design or implementation.
-- ⭐ If you find something useful here, a star always makes my day.
-- 🚀 Always open to collaborations on distributed systems, backend infrastructure, or mobile apps.
+```text
+1. Build around clear interfaces
+2. Keep critical logic deterministic
+3. Instrument everything important
+4. Use feedback loops to improve systems
+5. Treat AI as part of an engineered workflow, not magic
+```
+
+---
 
 
+## Currently Interested In
+
+- AI infrastructure
+- applied agent systems
+- RAG and retrieval pipelines
+- backend and platform engineering
+- developer tooling
+- evaluation, observability, and reliability for AI products
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hongxi-chen-063721324/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Jaydccq">
+    <img src="https://img.shields.io/badge/GitHub-Jaydccq-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B1020,35:16213E,70:1A1A2E,100:0F3460" />
+</p>
