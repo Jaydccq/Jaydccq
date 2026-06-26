@@ -53,6 +53,7 @@ My recent work centers on:
 
 I care about systems that are not only intelligent, but also observable, testable, and production-ready.
 
+Resume Link: https://www.dropbox.com/scl/fi/489x42fcmbx9x6pkyvpbd/Hongxi_Chen_resume.pdf?rlkey=66bw3etqj1ikgtld9ptfddzkv&st=ie3ym350&dl=0
 ---
 
 ## Current Focus
